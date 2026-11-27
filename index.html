@@ -172,6 +172,30 @@
       .photo-ring { animation: none; }
       .animated-section { transition: none; }
     }
+
+    /* Better line breaks */
+    h1, h2, h3 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+    .tags span { white-space: nowrap; }
+
+    /* Phone screens */
+    @media (max-width: 600px) {
+      nav {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 6px;
+        padding: 10px 12px;
+      }
+      nav a { font-size: clamp(11px, 3.4vw, 14px); white-space: nowrap; }
+      .hero { padding: 40px 16px; }
+      .photo-ring { width: 150px; height: 150px; }
+      section.content { padding: 32px 16px; }
+      h2 { font-size: 23px; margin-bottom: 18px; }
+      .grid { grid-template-columns: 1fr; }
+      .card { padding: 18px; }
+      .card h3 { font-size: 17px; line-height: 1.5; }
+      .card p { font-size: 15px; }
+    }
   </style>
 </head>
 <body>
@@ -321,7 +345,7 @@
     </div>
   </section>
 
-  <footer>seatdalin010@gmail.com</footer>
+  <footer>© 2026 Seat Dalin</footer>
 
   <script>
     // Show each section when the visitor scrolls to it
